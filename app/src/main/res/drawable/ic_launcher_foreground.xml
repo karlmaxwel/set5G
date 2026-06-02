@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Red Circle -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+
+    <!-- 5G Text (Clean, standard block style) -->
+    <!-- '5' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,40 L54,40 L54,45 L39,45 L39,52 L50,52 C52.2,52 54,53.8 54,56 L54,64 C54,66.2 52.2,68 50,68 L34,68 L34,63 L50,63 L50,57 L34,57 Z" />
+
+    <!-- 'G' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,40 L78,40 L78,45 L63,45 L63,63 L73,63 L73,56 L68,56 L68,51 L78,51 L78,68 L58,68 Z" />
+</vector>
